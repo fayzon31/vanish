@@ -1,0 +1,59 @@
+=====================================================
+  VANISH  -  Discord DM cleaner  -  v1.0.0
+=====================================================
+
+  >>> To start, double-click  start.bat  <<<
+      That is the only file you need to open.
+
+
+HOW TO USE
+----------
+1. Double-click start.bat
+2. Paste your Discord token, then press Enter
+   (it stays hidden while you paste; that is normal).
+3. Paste the channel ID, the DM link, or the other
+   person's username. Type  list  to choose from your DMs.
+4. Check the numbers, then type  DELETE  to start.
+
+Needs Python 3.8+ from https://www.python.org/downloads/
+(tick "Add python.exe to PATH" during setup).
+
+PRIVACY
+-------
+Vanish runs on your computer only. It talks only to
+Discord's official servers, sends nothing to the developer
+or anyone else, and never saves your token.
+
+CONTACT THE DEVELOPER
+---------------------
+Discord:   rru.1
+Instagram: https://www.instagram.com/riyad__31mh/
+
+
+=====================================================
+  طريقة الاستخدام
+=====================================================
+
+  >>> للتشغيل: انقر مرتين على  start.bat  فقط <<<
+
+1. انقر مرتين على start.bat
+2. الصق توكن ديسكورد ثم اضغط Enter
+   (لن يظهر وأنت تلصقه، وهذا طبيعي).
+3. الصق رقم المحادثة أو رابطها أو اسم المستخدم.
+   اكتب  list  لتختار من محادثاتك.
+4. راجع الأرقام ثم اكتب  DELETE  لتبدأ.
+
+تحتاج بايثون 3.8 أو أحدث من python.org
+(فعّل خيار "Add python.exe to PATH" أثناء التثبيت).
+
+الخصوصية
+--------
+الأداة تعمل على جهازك فقط، وتتصل بخوادم ديسكورد الرسمية
+فقط، ولا ترسل أي شيء للمطوّر أو لأي جهة، ولا تحفظ التوكن.
+
+للتواصل مع المطوّر
+-----------------
+ديسكورد:   rru.1
+إنستغرام:  https://www.instagram.com/riyad__31mh/
+
+تنبيه: الأداة غير تابعة لشركة Discord، واستخدامها على مسؤوليتك.
