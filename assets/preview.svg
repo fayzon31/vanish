@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 420" width="880" height="420" role="img" aria-label="Vanish Terminal Preview">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D0D14"/>
+      <stop offset="100%" stop-color="#08080D"/>
+    </linearGradient>
+    <linearGradient id="progGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="420" rx="14" fill="url(#termBg)" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <path d="M 1 14 Q 1 1 14 1 L 866 1 Q 879 1 879 14 L 879 40 L 1 40 Z" fill="#141420"/>
+  <line x1="1" y1="40" x2="879" y2="40" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="24" cy="20" r="6" fill="#EF4444" opacity="0.85"/>
+  <circle cx="44" cy="20" r="6" fill="#FACC15" opacity="0.85"/>
+  <circle cx="64" cy="20" r="6" fill="#4ADE80" opacity="0.85"/>
+  <text x="440" y="25" text-anchor="middle" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="12.5" fill="#80848E">Vanish — v1.0.0</text>
+  <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="14">
+    <rect x="30" y="64" width="26" height="22" rx="4" fill="#8B5CF6"/>
+    <text x="43" y="80" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="13">1</text>
+    <text x="68" y="80" fill="#F4F4F8" font-weight="700">Sign in</text>
+    <text x="134" y="80" fill="#4B4E59">────────────────────────────────────────────────────────────────────────</text>
+    <text x="34" y="108" fill="#4ADE80" font-weight="700">✓</text>
+    <text x="54" y="108" fill="#E4E4EE">Signed in as <tspan font-weight="700" fill="#FFFFFF">Alex</tspan></text>
+    <text x="205" y="108" fill="#80848E">@alex  ·  39 open DMs</text>
+    <rect x="30" y="138" width="26" height="22" rx="4" fill="#8B5CF6"/>
+    <text x="43" y="154" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="13">2</text>
+    <text x="68" y="154" fill="#F4F4F8" font-weight="700">Choose a conversation</text>
+    <text x="252" y="154" fill="#4B4E59">─────────────────────────────────────────────────────────</text>
+    <text x="34" y="182" fill="#A78BFA" font-weight="700">›</text>
+    <text x="54" y="182" fill="#E4E4EE">Conversation: <tspan fill="#C4B5FD">1234567890123456789</tspan></text>
+    <rect x="30" y="212" width="26" height="22" rx="4" fill="#8B5CF6"/>
+    <text x="43" y="228" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="13">3</text>
+    <text x="68" y="228" fill="#F4F4F8" font-weight="700">Scan</text>
+    <text x="112" y="228" fill="#4B4E59">───────────────────────────────────────────────────────────────────────────</text>
+    <text x="34" y="256" fill="#80848E">Read</text>
+    <text x="130" y="256" fill="#E4E4EE" font-weight="700">2,140 messages</text>
+    <text x="34" y="280" fill="#80848E">├</text>
+    <text x="52" y="280" fill="#E4E4EE">Yours</text>
+    <text x="166" y="280" fill="#A78BFA" font-weight="700">812</text>
+    <text x="210" y="280" fill="#80848E">will be deleted</text>
+    <text x="34" y="302" fill="#80848E">├</text>
+    <text x="52" y="302" fill="#E4E4EE">Your calls</text>
+    <text x="174" y="302" fill="#FACC15" font-weight="700">24</text>
+    <text x="210" y="302" fill="#80848E">call/system messages; Discord blocks deleting these</text>
+    <text x="34" y="324" fill="#80848E">└</text>
+    <text x="52" y="324" fill="#E4E4EE">Theirs</text>
+    <text x="150" y="324" fill="#80848E" font-weight="700">1,304</text>
+    <text x="210" y="324" fill="#80848E">only the other person can delete these</text>
+    <rect x="30" y="352" width="26" height="22" rx="4" fill="#8B5CF6"/>
+    <text x="43" y="368" text-anchor="middle" fill="#FFFFFF" font-weight="700" font-size="13">4</text>
+    <text x="68" y="368" fill="#F4F4F8" font-weight="700">Delete</text>
+    <text x="128" y="368" fill="#4B4E59">─────────────────────────────────────────────────────────────────────────</text>
+    <text x="34" y="396" fill="#A78BFA" font-weight="600">Deleting</text>
+    <rect x="114" y="384" width="260" height="12" rx="6" fill="#232334"/>
+    <rect x="114" y="384" width="130" height="12" rx="6" fill="url(#progGrad)"/>
+    <text x="392" y="396" fill="#FFFFFF" font-weight="700">406/812</text>
+    <text x="472" y="396" fill="#80848E">50%  ·  41/min  ·  ETA 9:20</text>
+  </g>
+</svg>
