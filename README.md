@@ -1,165 +1,176 @@
 <div align="center">
 
+<img src="assets/banner.svg" alt="Vanish — Discord DM Cleaner" width="100%" />
+
+<br/><br/>
+
 # Vanish
 
-**Clean up your Discord DMs in minutes.**
+**Clean up your Discord DMs and group chats in minutes — fast, private, zero dependencies.**
 
-Vanish deletes your own messages from any direct message or group chat.
-It's a single Python file, needs nothing to install, and respects Discord's rate limits.
+[![Release](https://img.shields.io/github/v/release/maycalmrdem-star/vanish?style=for-the-badge&color=8b5cf6&label=Release)](https://github.com/maycalmrdem-star/vanish/releases/latest)
+[![Python](https://img.shields.io/badge/Python-3.8%2B-8b5cf6?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![Dependencies](https://img.shields.io/badge/Dependencies-None-22c55e?style=for-the-badge)](#privacy-runs-on-your-device-only)
+[![License](https://img.shields.io/badge/License-MIT-8b5cf6?style=for-the-badge)](LICENSE)
 
-![Python](https://img.shields.io/badge/python-3.8%2B-8b5cf6)
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-8b5cf6)
-![Dependencies](https://img.shields.io/badge/dependencies-none-8b5cf6)
-![License](https://img.shields.io/badge/license-MIT-8b5cf6)
-
-[العربية](README.ar.md)
-
-### ▶ To start, just double-click `start.bat`
+[**Download v1.0.0**](https://github.com/maycalmrdem-star/vanish/releases/latest) · [**Quick Start**](#quick-start) · [**CLI Options**](#command-line-options) · [**Privacy**](#privacy-runs-on-your-device-only) · [**العربية**](README.ar.md)
 
 </div>
 
 ---
 
-```
-  ██╗   ██╗ █████╗ ███╗   ██╗██╗███████╗██╗  ██╗
-  ██║   ██║██╔══██╗████╗  ██║██║██╔════╝██║  ██║
-  ██║   ██║███████║██╔██╗ ██║██║███████╗███████║
-  ╚██╗ ██╔╝██╔══██║██║╚██╗██║██║╚════██║██╔══██║
-   ╚████╔╝ ██║  ██║██║ ╚████║██║███████║██║  ██║
-    ╚═══╝  ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝╚══════╝╚═╝  ╚═╝
+<div align="center">
+  <img src="assets/preview.svg" alt="Vanish Terminal UI Preview" width="880" />
+</div>
 
-   1   Sign in ──────────────────────────────────────
-  ✓  Signed in as Alex  @alex  ·  39 open DMs
+<br/>
 
-   2   Choose a conversation ────────────────────────
-  › Conversation: 1234567890123456789
+> **Windows users:** Double-click **`start.bat`**. That's the only file you need to open.
 
-   3   Scan ─────────────────────────────────────────
-  Read       2,140 messages
-  ├ Yours           812   will be deleted
-  ├ Your calls       24   call/system messages; Discord blocks deleting these
-  └ Theirs        1,304   only the other person can delete these
+---
 
-   4   Delete ───────────────────────────────────────
-  Deleting  ████████████░░░░░░░░░░░░  406/812  50%  41/min  ETA 9:20
-```
+## Why Vanish?
 
-## Features
+| | Feature | Details |
+|---|---|---|
+| **1** | **Guided 3-Step Flow** | Paste your token, pick a DM or group chat, and type `DELETE` to confirm. |
+| **2** | **Flexible Chat Selection** | Target by Channel ID, DM link, username, or pick interactively from `list`. |
+| **3** | **Scan Before Deleting** | Preview exact counts of your messages, call/system messages, and the other user's messages before anything is touched. |
+| **4** | **Rate-Limit Aware** | Reads Discord's `X-RateLimit` headers dynamically so it runs as fast as Discord allows without fixed-delay guesswork. |
+| **5** | **Auto-Retry & Logs** | Retries temporary network/server errors automatically and logs only message IDs and error codes. |
+| **6** | **Smart Filters & Dry Run** | Filter by `--after`, `--before`, or `--contains`, or test safely with `--dry-run`. |
+| **7** | **Zero Dependencies** | One readable Python file ([`vanish.py`](vanish.py)) using only the Python standard library. |
 
-- **Three steps:** paste your token, pick the conversation, confirm.
-- **Pick a chat any way you like:** a channel ID, a DM link, the other person's username, or choose from a list.
-- **Scans before it deletes.** You see how many messages are yours, how many are calls, and how many belong to the other person, before anything is removed.
-- **Paces itself to the rate limit.** Vanish reads Discord's rate-limit headers and runs as fast as Discord allows, without guessing a fixed delay.
-- **Recovers on its own.** Temporary server and network errors are retried, and every failure is reported witho its reason.
+---
 
-- **Private by design.** Your token is read once, kept in memory, and never written anywhere. The log file holds message IDs and error codes only.
-- **Filters:** by date range, by text, or a dry run that deletes nothing.
-- **Nothing to install.** It uses only the Python standard library.
+## Quick Start
 
-## Requirements
+### Requirements
+- **Python 3.8+** ([python.org/downloads](https://www.python.org/downloads/)) — on Windows, tick **"Add python.exe to PATH"** during installation.
 
-- Python 3.8 or newer ([download](https://www.python.org/downloads/)). On Windows, tick **"Add python.exe to PATH"** during setup.
+### Run
+- **Windows:** Double-click **`start.bat`**.
+- **macOS / Linux:**
+  ```bash
+  python3 vanish.py
+  ```
 
-## Quick start
+Follow the three prompts on screen:
+1. **Paste your token** (hidden while typing/pasting).
+2. **Choose the conversation** (Channel ID, DM link, username, or `list`).
+3. **Type `DELETE`** to begin. Press `Ctrl+C` anytime to pause safely.
 
-**Windows:** double-click **`start.bat`**. That's the only file you need to open. Don't run the other files.
+---
 
-#(macOS / Linux:**
+<details>
+<summary><strong>How to get your Discord token</strong> (click to expand)</summary>
 
-```bash
-python3 vanish.py
-```
-
-Then follow the three steps on screen:
-
-1. **Paste your token.** The input is hidden while you type or paste.
-2. **Choose the conversation.** Paste a channel ID, a DM link, or the username. Type `list` to pick from your open DMs.
-3. **Type `DELETE`** to confirm. A progress bar shows the count, speed and time left.
-
-## Getting your token
-
-Your token works like a password: anyone who has it controls your account. Never share it or paste it anywhere except Vanish.
+> Your token works like a password: anyone with it controls your account. Never share it or paste it anywhere except Vanish.
 
 1. Open [discord.com/app](https://discord.com/app) in a browser and log in.
 2. Press `F12` and open the **Network** tab.
-3. Click any conversation, then click a request to `api/v9` in the list.
+3. Click any conversation, then select a request to `api/v9`.
 4. Under **Request Headers**, copy the value of `authorization`.
 
-If you think your token has leaked, change your Discord password. This signs out every session and makes the old token useless.
+*If you ever think your token leaked, change your Discord password immediately to invalidate all active sessions.*
 
-## Getting a channel ID
+</details>
 
-- **Easiest:** open the DM in a browser. The last number in the address bar is the channel ID, as in `discord.com/channels/@me/`**`1234567890123456789`**. You can also paste the whole link.
-- **In the app:** turn on *Settings → Advanced → Developer Mode*, then right-click the DM and choose **Copy Channel ID**.
+<details>
+<summary><strong>How to get a Channel ID</strong> (click to expand)</summary>
 
-## Command-line options
+- **Browser (easiest):** Open the DM in your browser. The last number in the URL (`discord.com/channels/@me/1234567890123456789`) is the Channel ID — or paste the entire link.
+- **Discord App:** Enable *Settings → Advanced → Developer Mode*, right-click the DM, and choose **Copy Channel ID**.
 
-Run without options for the guided mode. Options skip the questions:
+</details>
 
-| Option | What it does |
+---
+
+## Command-Line Options
+
+Run `vanish.py` without flags for interactive mode, or pass flags to automate:
+
+| Option | Description |
 |---|---|
 | `--user NAME` | Clean the DM with this username |
-| `--channel ID` | Clean this channel ID or DM link (can be repeated) |
+| `--channel ID` | Clean this channel ID or DM link (repeatable) |
 | `--all` | Clean every open DM |
 | `--after YYYY-MM-DD` | Only messages after this date |
 | `--before YYYY-MM-DD` | Only messages before this date |
-| `--contains TEXT` | Only messages that contain this text |
-| `--dry-run` | Show what would be deleted, delete nothing |
+| `--contains TEXT` | Only messages containing this text |
+| `--dry-run` | Preview what would be deleted without deleting |
 | `--verbose` | Print every deleted message |
 | `--yes` | Skip the confirmation prompt |
 | `--delay SECONDS` | Minimum pause between deletes (default `0.25`) |
 
-You can also set the token in the `DISCORD_TOKEN@ environment variable instead of pasting it.
+You can also pass the token via `DISCORD_TOKEN`:
 
 ```bash
 python vanish.py --user someone --after 2024-01-01 --dry-run
 ```
 
-## FAQ
-
-**Why are some messages still there?**
-Discord only lets you delete your own messages. The other person's messages, and call messages ("started a call"), can't be deleted by anyone else. The scan shows how manny of each there are.
-
-**How fast is it?**
-About 40 to 60 messages a minute. Discord sets this limit for each conversation, and no tool can go faster without getting blocked.
-
-**Is it safe to stop halfway?**
-Yes. Press `Ctrl+C`. Messages already deleted stay deleted, and the next run only finds what's left.
-
-**The window shows strange characters.**
-Use Windows Terminal (the default on Windows 11) or any modern terminal. To turn colours off, set `NO_COLOR=1`.
+---
 
 ## Privacy: runs on your device only
 
-- Vanish runs entirely on your own computer.
-- It talks only to Discord's official API (`discord.com`), the same one the Discord app uses. It sends nothing to the developer or to any other server, and has no analytics or tracking.
-- Your token stays in memory while the tool runs and is never saved to a file.
-- The code is one readable file, [`vanish.py`](vanish.py), so you can check all of this yourself.
+- Runs **100% locally** on your machine.
+- Talks **only** to Discord's official API (`discord.com`) — zero telemetry, analytics, or third-party servers.
+- Your token stays in memory while running and is **never** written to disk.
+- Everything lives in one auditable file: [`vanish.py`](vanish.py).
+
+---
+
+## FAQ
+
+<details>
+<summary><strong>Why are some messages still there?</strong></summary>
+
+Discord only allows deleting your own messages. The other person's messages and system/call messages ("started a call") cannot be deleted by anyone else. Vanish's scan shows the exact breakdown beforehand.
+
+</details>
+
+<details>
+<summary><strong>How fast is it?</strong></summary>
+
+Typically **40–60 messages per minute**, which is the rate limit Discord enforces per conversation.
+
+</details>
+
+<details>
+<summary><strong>Is it safe to stop halfway?</strong></summary>
+
+Yes. Press `Ctrl+C`. Already-deleted messages stay deleted, and the next run picks up what remains.
+
+</details>
+
+<details>
+<summary><strong>The terminal shows strange characters</strong></summary>
+
+Use **Windows Terminal** (default on Windows 11) or any modern terminal. To disable colors, set `NO_COLOR=1`.
+
+</details>
+
+---
 
 ## Files
 
-| File | What it is |
+| File | Purpose |
 |---|---|
-| `start.bat` | **Double-click this to start.** |
-| `vanish.py` | The tool itself |
-| `HOW-TO-USE.txt` | Short instructions in English and Arabic |
-| `README.md` / `README.ar.md` | This guide |
-| `CHANGELOG.md` | Version history |
-| `LICENSE` | MIT license |
+| `start.bat` | **One-click Windows launcher** |
+| [`vanish.py`](vanish.py) | Single-file CLI tool (stdlib only) |
+| [`HOW-TO-USE.txt`](HOW-TO-USE.txt) | Quick instructions in English & Arabic |
+| [`README.md`](README.md) / [`README.ar.md`](README.ar.md) | Documentation (EN / AR) |
+| [`CHANGELOG.md`](CHANGELOG.md) | Release history |
+| [`LICENSE`](LICENSE) | MIT License |
 
-## Contact the developer
+---
 
-Questions, bugs or ideas? Get in touch:
+## Contact & Disclaimer
 
-- **Discord:** `rru.1`
-- **Instagram:** [@riyad__31mh](https://www.instagram.com/riyad__31mh/)
+- **Discord:** `rru.1` · **Instagram:** [@riyad__31mh](https://www.instagram.com/riyad__31mh/)
 
-## Disclaimer
+> Vanish is not affiliated with, endorsed by, or connected to Discord Inc. Automating a user account ("self-bot") violates [Discord's Terms of Service](https://discord.com/terms) and may result in account suspension. Use at your own risk. Deleted messages cannot be recovered.
 
-Vanish is not affiliated with, endorsed by, or connected to Discord Inc.
-Automating a user account ("self-bot") goes against [Discord's Terms of Service](https://discord.com/terms) and can get an account suspended. You use this tool at your own risk.
-Deleted messages can't be recovered.
-
-## License
-
-[MIT](LICENSE)
+<div align="center">
+  <sub>Licensed under the <a href="LICENSE">MIT License</a></sub>
+</div>
